@@ -1,6 +1,6 @@
 "use client";
 
-import Image from "next/image";
+import { LoadImage } from "@/components/LoadImage";
 import Link from "next/link";
 import { useState } from "react";
 import { Glyph, SectionNum } from "@/components/Decor";
@@ -26,7 +26,7 @@ export function GuidesCta() {
             <Link key={g.id} href={`/guides/${g.id}/`}
               className={`rv group relative block aspect-[4/5] max-h-[560px] overflow-hidden rounded-[22px] border-[3px] border-white ${i === 1 ? "mt-[60px] max-[760px]:mt-0" : ""}`}
               style={{ ["--d" as string]: `${i * 0.15}s` }}>
-              <Image src={asset(`/images/${g.image}.${g.image === "guide-chain" ? "png" : "webp"}`)} alt="" fill sizes="(max-width:760px) 92vw, 560px" className="object-cover transition-transform duration-1000 ease-out-soft group-hover:scale-[1.06]" />
+              <LoadImage src={asset(`/images/${g.image}.${g.image === "guide-chain" ? "png" : "webp"}`)} alt="" fill sizes="(max-width:760px) 92vw, 560px" className="object-cover transition-transform duration-1000 ease-out-soft group-hover:scale-[1.06]" />
               <div className="pointer-events-none absolute inset-0 bg-gradient-to-b from-transparent from-35% to-navy/90" />
               <span className="absolute top-4.5 right-5 font-display text-[13px] font-bold text-sun">Max Skill AI</span>
               <div className="absolute inset-x-5.5 bottom-4.5">

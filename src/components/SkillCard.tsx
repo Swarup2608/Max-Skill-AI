@@ -1,6 +1,6 @@
 "use client";
 
-import Image from "next/image";
+import { LoadImage } from "@/components/LoadImage";
 import Link from "next/link";
 import { useRef, type CSSProperties, type ReactNode } from "react";
 import { FiArrowRight, FiCopy, FiDownload, FiFileText } from "react-icons/fi";
@@ -35,7 +35,7 @@ export function SkillCard({ skill: s, className = "", style, highlight = (t) => 
     >
       <Link href={href} className="relative block aspect-square overflow-hidden rounded-2xl bg-peri-soft" tabIndex={-1}>
         <span className="absolute top-3 right-3 z-[2] rounded-full bg-white/90 px-3 py-1.5 text-[11px] font-semibold text-navy backdrop-blur">{s.cat}</span>
-        <Image src={asset(skillImage(s))} alt="" width={600} height={600} className="size-full object-cover transition-transform duration-800 ease-out-soft group-hover:scale-[1.07]" />
+        <LoadImage src={asset(skillImage(s))} alt="" width={600} height={600} wrapClassName="size-full" className="size-full object-cover transition-transform duration-800 ease-out-soft group-hover:scale-[1.07]" />
       </Link>
       <div className="px-2 pt-3.5 pb-1.5">
         <h4 className="font-display text-[17px] font-bold break-words text-navy-2">

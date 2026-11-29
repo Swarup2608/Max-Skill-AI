@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Image from "next/image";
+import { LoadImage } from "@/components/LoadImage";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { FiCheck, FiStar } from "react-icons/fi";
@@ -59,7 +59,7 @@ export default async function GuidePage({ params }: Props) {
             <span className="absolute -top-6 -left-2.5 -z-10 size-37.5 animate-bob rounded-full bg-sun" />
             <span className="absolute -right-4 -bottom-5 -z-10 size-27.5 animate-bob-slow rounded-full bg-peri" />
             <div className="relative ml-auto aspect-[4/5] max-h-[520px] -rotate-2 overflow-hidden rounded-[30px] border-5 border-white shadow-[0_40px_80px_-35px_rgba(27,42,107,.55)] transition-transform duration-600 hover:scale-[1.02] hover:rotate-0">
-              <Image src={asset(`/images/${g.image}.${g.image === "guide-chain" ? "png" : "webp"}`)} alt="" fill priority sizes="(max-width:900px) 80vw, 420px" className="object-cover" />
+              <LoadImage src={asset(`/images/${g.image}.${g.image === "guide-chain" ? "png" : "webp"}`)} alt="" fill priority sizes="(max-width:900px) 80vw, 420px" className="object-cover" />
             </div>
           </div>
         </div>
@@ -77,7 +77,7 @@ export default async function GuidePage({ params }: Props) {
                 <div className="mb-3.5 flex items-center gap-4"><SectionNum n={s.n} /><h2 className="font-display text-[clamp(22px,2.6vw,30px)] leading-[1.15] font-extrabold">{s.h}</h2></div>
                 {g.id === "write" && i === 0 && (
                   <div className="mt-1.5 mb-4.5 overflow-hidden rounded-[18px] bg-peri-soft">
-                    <Image src={asset("/images/guide-anatomy.webp")} alt="" width={1400} height={788} className="w-full" />
+                    <LoadImage src={asset("/images/guide-anatomy.webp")} alt="" width={1400} height={788} className="w-full" />
                   </div>
                 )}
                 <p className="text-base leading-[1.8] text-[#d7dbf7]">{s.p}</p>
@@ -113,7 +113,7 @@ export default async function GuidePage({ params }: Props) {
               {others.map((o) => (
                 <Link key={o.id} href={`/guides/${o.id}/`} className="rv flex min-w-0 items-center gap-4 rounded-[22px] border-[1.5px] border-peri-2/40 p-3.5 transition duration-400 hover:-translate-y-1 hover:bg-peri/18">
                   <div className="relative h-22.5 w-18 flex-none overflow-hidden rounded-xl bg-peri-soft">
-                    <Image src={asset(`/images/${o.image}.webp`)} alt="" fill sizes="72px" className="object-cover" />
+                    <LoadImage src={asset(`/images/${o.image}.webp`)} alt="" fill sizes="72px" className="object-cover" />
                   </div>
                   <div><small className="text-xs text-[#9ea6d8]">Next guide · {o.level}</small><b className="mt-1 block font-display text-[17px]">{o.title}</b></div>
                 </Link>

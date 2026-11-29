@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Image from "next/image";
+import { LoadImage } from "@/components/LoadImage";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { FiCheck, FiPackage, FiSettings } from "react-icons/fi";
@@ -127,7 +127,7 @@ export default async function SkillPage({ params }: Props) {
             <Head n={3} title="How it works" />
             <div className="grid grid-cols-2 items-center gap-12.5 max-[860px]:grid-cols-1">
               <div className="rv rv-l"><div className="animate-bob">
-                <Image src={asset("/images/how-it-works.webp")} alt="" width={1400} height={788} className="w-full" />
+                <LoadImage src={asset("/images/how-it-works.webp")} alt="" width={1400} height={788} className="w-full" />
               </div></div>
               <Steps steps={s.steps} />
             </div>

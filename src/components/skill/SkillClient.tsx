@@ -1,6 +1,6 @@
 "use client";
 
-import Image from "next/image";
+import { LoadImage } from "@/components/LoadImage";
 import { useEffect, useRef, useState } from "react";
 import { FiCopy, FiDownload, FiFileText } from "react-icons/fi";
 import { useSkillActions } from "@/components/useSkillActions";
@@ -37,7 +37,7 @@ export function TiltFrame({ src, alt }: { src: string; alt: string }) {
   useTilt(ref, 10, 0);
   return (
     <div ref={ref} className="relative aspect-square rotate-2 overflow-hidden rounded-[34px] border-5 border-white bg-peri-soft shadow-[0_40px_80px_-35px_rgba(27,42,107,.55)] transition-transform duration-600 ease-out-soft">
-      <Image src={asset(src)} alt={alt} fill sizes="(max-width:900px) 86vw, 480px" priority className="object-cover" />
+      <LoadImage src={asset(src)} alt={alt} fill sizes="(max-width:900px) 86vw, 480px" priority className="object-cover" />
     </div>
   );
 }

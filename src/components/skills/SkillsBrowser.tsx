@@ -1,6 +1,6 @@
 "use client";
 
-import Image from "next/image";
+import { LoadImage } from "@/components/LoadImage";
 import Link from "next/link";
 import { useEffect, useMemo, useState, type ReactNode } from "react";
 import { FiCheck, FiFilter, FiGrid, FiList, FiSearch, FiX } from "react-icons/fi";
@@ -157,7 +157,7 @@ export function SkillsBrowser() {
           </div>
           <div className="rv rv-r max-[900px]:mx-auto max-[900px]:max-w-[420px]" style={{ ["--d" as string]: ".15s" }}>
             <div className="animate-bob">
-              <Image src={asset("/images/skills-hero.webp")} alt="The Max Skill AI crew browsing a shelf of skills" width={1400} height={1050} priority className="w-full" />
+              <LoadImage src={asset("/images/skills-hero.webp")} alt="The Max Skill AI crew browsing a shelf of skills" width={1400} height={1050} priority className="w-full" />
             </div>
           </div>
         </div>
@@ -256,7 +256,7 @@ export function SkillsBrowser() {
                 ))
               ) : (
                 <div className="col-span-full px-5 py-10 text-center">
-                  <Image src={asset("/images/empty-state.webp")} alt="" width={520} height={520} className="mx-auto mb-3.5 w-[min(260px,60vw)]" />
+                  <LoadImage src={asset("/images/empty-state.webp")} alt="" width={520} height={520} className="mx-auto mb-3.5 w-[min(260px,60vw)]" />
                   <h3 className="mb-1.5 font-display text-2xl font-bold">No skills match</h3>
                   <p className="mb-4.5 text-sm text-mist">Try a different word or clear a filter.</p>
                   <button className={btnCoral} onClick={clearAll}>Clear filters</button>

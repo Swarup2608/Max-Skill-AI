@@ -1,0 +1,53 @@
+/* ============================================================
+   Dark theme (opt-in; light is the default). <html data-theme="dark">
+   is set before first paint by the inline script in layout.tsx when
+   the visitor has chosen it, and flipped by <ThemeToggle>.
+
+   The light design has two kinds of section: cream (navy text) and
+   navy (white text). In dark mode the cream sections turn into a deep
+   night blue and their text turns light; the navy sections keep their
+   colours, so they still read as a separate band.
+   ============================================================ */
+
+html { color-scheme: light; }
+html[data-theme="dark"] {
+  color-scheme: dark;
+
+  /* remap the tokens used on cream sections */
+  --color-cream: #0c1130;      /* page background */
+  --color-ink: #e3e6fb;        /* body text */
+  --color-navy-2: #eef0ff;     /* headings / strong text */
+  --color-muted: #a3abd9;      /* secondary text */
+  --color-peri-soft: #222a62;  /* image placeholders */
+  /* --color-navy stays as is: navy bands (and the road art) keep their colour */
+
+  --surface: #171e4d;          /* what "white" cards become */
+  --surface-line: rgb(255 255 255 / 0.1);
+}
+
+/* smooth switch (skipped on first paint: the class is added by the toggle) */
+html.theme-anim, html.theme-anim *, html.theme-anim *::before, html.theme-anim *::after {
+  transition: background-color .45s ease, border-color .45s ease, color .45s ease, fill .45s ease !important;
+}
+
+/* white cards / pills on cream sections become dark surfaces */
+html[data-theme="dark"] :is(.bg-white, .max-\[820px\]\:bg-white) { background-color: var(--surface); }
+html[data-theme="dark"] .bg-white\/90 { background-color: rgb(23 30 77 / 0.9); }
+html[data-theme="dark"] .border-white { border-color: var(--surface-line); }
+html[data-theme="dark"] :is(.border-\[\#e7e4dc\], .border-\[\#e3e1da\], .border-\[\#dfe2f5\], .border-\[\#e3e6f7\]) {
+  border-color: var(--surface-line);
+}
+
+/* navy text sits on cream/white in light mode, so it turns light here... */
+html[data-theme="dark"] .text-navy { color: var(--color-navy-2); }
+/* ...except on the always-light chips */
+html[data-theme="dark"] .bg-sun.text-navy { color: #16225c; }
+/* selected pills (white pill + navy text on a navy band) turn coral */
+html[data-theme="dark"] .bg-white.text-navy { background-color: var(--color-coral); border-color: var(--color-coral); color: #fff; }
+
+/* decor */
+html[data-theme="dark"] .cloud { opacity: .12; }
+html[data-theme="dark"] mark { background: rgb(255 210 63 / 0.35); }
+
+/* the hero illustrations were drawn for cream: soften them a little */
+html[data-theme="dark"] main img:not(.pix) { filter: brightness(.94); }

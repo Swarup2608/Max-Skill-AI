@@ -1,6 +1,6 @@
 "use client";
 
-import Image from "next/image";
+import { LoadImage } from "@/components/LoadImage";
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import { FiCheck, FiCopy, FiDownload } from "react-icons/fi";
@@ -57,7 +57,7 @@ export function Featured() {
         <div className="rv relative z-[4] mx-auto -mt-30 grid w-[min(940px,88vw)] grid-cols-[1.1fr_1fr_64px] rounded-[28px] bg-white shadow-[0_40px_80px_-30px_rgba(27,42,107,.45)] max-[820px]:-mt-15 max-[820px]:grid-cols-1" style={{ ["--d" as string]: ".2s" }}>
           <div className="relative -mt-2.5 -mb-7.5 -ml-17.5 max-[820px]:mx-auto max-[820px]:-mt-10 max-[820px]:w-4/5">
             <div className="animate-bob">
-              <Image src={asset("/images/hero.webp")} alt="" width={1400} height={933} className="w-full drop-shadow-[0_24px_30px_rgba(27,42,107,.25)]" />
+              <LoadImage src={asset("/images/hero.webp")} alt="" width={1400} height={933} className="w-full drop-shadow-[0_24px_30px_rgba(27,42,107,.25)]" />
             </div>
           </div>
           <div className="px-5 py-9">

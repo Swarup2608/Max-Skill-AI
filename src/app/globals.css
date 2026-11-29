@@ -1,5 +1,8 @@
 @import "tailwindcss";
 
+/* `dark:` follows <html data-theme="dark"> (see theme.css / ThemeToggle) */
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+
 @theme {
   --color-navy: #16225c;
   --color-navy-2: #1b2a6b;

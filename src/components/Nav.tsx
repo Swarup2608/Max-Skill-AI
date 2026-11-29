@@ -7,6 +7,7 @@ import { FiStar } from "react-icons/fi";
 import { repoURL } from "@/lib/site";
 import { btnCoral, container } from "@/lib/ui";
 import { LogoMark } from "./Decor";
+import { ThemeToggle } from "./ThemeToggle";
 
 const LINKS = [
   { href: "/", label: "Home" },
@@ -61,16 +62,19 @@ export function Nav() {
           })}
         </ul>
 
-        <a className={`${btnCoral} max-[820px]:hidden`} href={repoURL} target="_blank" rel="noopener noreferrer">
-          <FiStar /> Star on GitHub
-        </a>
-        <button className="hidden size-10 place-items-center max-[820px]:grid" aria-label="Open menu" aria-expanded={open} onClick={() => setOpen((o) => !o)}>
-          <span className="block">
-            <span className="my-1.25 block h-0.5 w-5.5 rounded bg-navy" />
-            <span className="my-1.25 block h-0.5 w-5.5 rounded bg-navy" />
-            <span className="my-1.25 block h-0.5 w-5.5 rounded bg-navy" />
-          </span>
-        </button>
+        <div className="flex items-center gap-3">
+          <ThemeToggle />
+          <a className={`${btnCoral} max-[820px]:hidden`} href={repoURL} target="_blank" rel="noopener noreferrer">
+            <FiStar /> Star on GitHub
+          </a>
+          <button className="hidden size-10 place-items-center max-[820px]:grid" aria-label="Open menu" aria-expanded={open} onClick={() => setOpen((o) => !o)}>
+            <span className="block">
+              <span className="my-1.25 block h-0.5 w-5.5 rounded bg-navy-2" />
+              <span className="my-1.25 block h-0.5 w-5.5 rounded bg-navy-2" />
+              <span className="my-1.25 block h-0.5 w-5.5 rounded bg-navy-2" />
+            </span>
+          </button>
+        </div>
       </div>
     </header>
   );
