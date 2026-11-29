@@ -125,7 +125,7 @@ export function SkillsBrowser() {
               </span>
             </h1>
             <p className="rv mt-4 mb-6 max-w-[460px] text-[15px] leading-[1.7] text-muted" style={{ ["--d" as string]: ".25s" }}>
-              Every SkillDrop skill in one place. Filter by category or tool, then copy, download or open any skill for the full details.
+              Every Max Skill AI skill in one place. Filter by category or tool, then copy, download or open any skill for the full details.
             </p>
             <form
               className="rv flex max-w-[440px] rounded-full bg-white p-1.5 shadow-[0_18px_40px_-18px_rgba(27,42,107,.35)]"
@@ -143,7 +143,7 @@ export function SkillsBrowser() {
           </div>
           <div className="rv rv-r max-[900px]:mx-auto max-[900px]:max-w-[420px]" style={{ ["--d" as string]: ".15s" }}>
             <div className="animate-bob">
-              <Image src={asset("/images/skills-hero.webp")} alt="The SkillDrop crew browsing a shelf of skills" width={1400} height={1050} priority className="w-full" />
+              <Image src={asset("/images/skills-hero.webp")} alt="The Max Skill AI crew browsing a shelf of skills" width={1400} height={1050} priority className="w-full" />
             </div>
           </div>
         </div>

@@ -45,7 +45,7 @@ export function Services() {
         <Svc delay={0.2} title="Open source" text="Free on GitHub. Fork it, improve it, open a pull request." icon={<FiUsers className="size-12 stroke-[1.6]" />} />
         <div className="rv rv-r max-[900px]:order-first max-[900px]:col-span-2" style={{ ["--d" as string]: ".15s" }}>
           <SectionNum n={1} />
-          <h2 className="display mt-4.5 mb-3 text-[clamp(30px,4vw,44px)]">Why SkillDrop</h2>
+          <h2 className="display mt-4.5 mb-3 text-[clamp(30px,4vw,44px)]">Why Max Skill AI</h2>
           <p className="mb-5.5 max-w-[330px] text-sm leading-[1.7] text-mist">
             Skills are folders of instructions that teach Claude to do one job really well. These are battle-tested on real projects.
           </p>

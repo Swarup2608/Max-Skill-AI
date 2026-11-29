@@ -18,7 +18,7 @@ export const GUIDES: Guide[] = [
     "level": "Beginner",
     "time": "3 min read",
     "image": "guide-install",
-    "summary": "Grab any skill from SkillDrop and get Claude using it, in Claude Code or in the Claude apps.",
+    "summary": "Grab any skill from Max Skill AI and get Claude using it, in Claude Code or in the Claude apps.",
     "sections": [
       {
         "h": "What a skill actually is",
@@ -26,7 +26,7 @@ export const GUIDES: Guide[] = [
       },
       {
         "h": "Step 1 — Get the file",
-        "p": "Open any skill on SkillDrop and hit Download, or Copy if you want to paste it yourself. You can also grab every skill at once with “Download all (.zip)”.",
+        "p": "Open any skill on Max Skill AI and hit Download, or Copy if you want to paste it yourself. You can also grab every skill at once with “Download all (.zip)”.",
         "list": [
           "Download: saves <folder>-SKILL.md",
           "Copy: puts the whole file on your clipboard",
@@ -41,7 +41,7 @@ export const GUIDES: Guide[] = [
       {
         "h": "Or use the one-line install",
         "p": "Every skill page has an install command that creates the folder and downloads the latest SKILL.md straight from GitHub.",
-        "code": "mkdir -p ~/.claude/skills/animated-business-website && curl -fsSL https://raw.githubusercontent.com/Swarup2608/claude-skills/main/skills/animated-business-website/SKILL.md -o ~/.claude/skills/animated-business-website/SKILL.md"
+        "code": "mkdir -p ~/.claude/skills/animated-business-website && curl -fsSL https://raw.githubusercontent.com/Swarup2608/max-skill-ai/main/skills/animated-business-website/SKILL.md -o ~/.claude/skills/animated-business-website/SKILL.md"
       },
       {
         "h": "Step 3 — Using the Claude apps instead?",
@@ -109,7 +109,7 @@ export const GUIDES: Guide[] = [
         "p": "Start a fresh session and ask for the task without naming the skill. If it doesn't trigger, sharpen the description. If the output is off, add an example of good output to the body."
       },
       {
-        "h": "Share it on SkillDrop",
+        "h": "Share it on Max Skill AI",
         "p": "Add your folder under skills/ in the repo, add an entry to skills-data.js, and open a pull request. It gets a card, a detail page and copy/download buttons automatically."
       }
     ],
@@ -130,6 +130,60 @@ export const GUIDES: Guide[] = [
       {
         "q": "Why isn't my skill triggering?",
         "a": "Almost always the description: make it name the situations and words a user would actually use."
+      }
+    ]
+  },
+  {
+    "id": "chain",
+    "title": "Chain skills into a client-ready workflow",
+    "level": "Advanced",
+    "time": "8 min read",
+    "image": "guide-chain",
+    "summary": "From \"no website\" lead to live site and launch plan",
+    "sections": [
+      {
+        "h": "Why chain skills",
+        "p": "Each skill is strongest when it owns one clear job. Chain them by saving each skill's result and using it as the next skill's input: the chain turns separate outputs into one client-ready result."
+      },
+      {
+        "h": "Step 1 — Find the leads",
+        "p": "Start with local-business-discovery. It finds businesses with no website and exports promising leads as a CSV."
+      },
+      {
+        "h": "Step 2 — Set the voice",
+        "p": "Choose one business from the CSV and run marketing-context. It studies the business and writes a brand-voice file that future skills can use."
+      },
+      {
+        "h": "Step 3 — Build the site",
+        "p": "Run animated-business-website with the chosen business details and brand-voice file. It turns those inputs into a polished, one-file animated website."
+      },
+      {
+        "h": "Step 4 — Plan the launch",
+        "p": "Pass the brand-voice file to social-media-manager. It creates a 30-day launch calendar tailored to the business, site, and available channels."
+      },
+      {
+        "h": "Run the chain with one prompt",
+        "p": "Use one focused prompt to ask Claude to run all four skills in order and confirm the output files before continuing.",
+        "code": "Run a complete workflow for one business:\n\n1. Use local-business-discovery to find one local business with no website and save the chosen lead as lead.csv.\n2. Use marketing-context to write a brand-voice file for that business and save it as brand-voice.md.\n3. Use animated-business-website with lead.csv and brand-voice.md to build index.html.\n4. Use social-media-manager with brand-voice.md and index.html to create a 30-day launch-calendar.md.\n\nBefore moving to the next step, summarize the output, list the file it created, and wait for me to approve it."
+      }
+    ],
+    "tips": [
+      "Save each step's output to a file so the next skill can read it.",
+      "Check each result before passing it on; fixing it early is cheaper.",
+      "Start with one business and test the full chain before doing a batch."
+    ],
+    "faq": [
+      {
+        "q": "Do the skills call each other automatically?",
+        "a": "No. Claude picks each skill based on your prompt and the files available."
+      },
+      {
+        "q": "Can I swap a step?",
+        "a": "Yes. Any skill whose input and output fit can slot in."
+      },
+      {
+        "q": "How long does a full run take?",
+        "a": "Usually one focused session per business."
       }
     ]
   }

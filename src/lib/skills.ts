@@ -210,7 +210,7 @@ export const SKILLS: Skill[] = [
       "You're onboarding a new brand or client"
     ],
     "prompts": [
-      "Set up my marketing context for SkillDrop",
+      "Set up my marketing context for Max Skill AI",
       "Define the brand voice and ICP for my freelancing studio",
       "Update my personas with this new audience"
     ],

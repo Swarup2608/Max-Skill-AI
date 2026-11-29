@@ -57,12 +57,18 @@ export function Library() {
 }
 
 function Marquee() {
-  const names = SKILLS.map((s) => s.folder);
+  const ideas = [
+    "Think bigger",
+    "Build smarter",
+    "Automate boldly",
+    "Create with AI",
+    "Make it happen",
+  ];
   return (
     <div className="relative z-[2] mt-5 overflow-hidden border-y border-white/10 py-6">
       <div className="flex w-max animate-marquee gap-12.5 font-display text-[28px] font-extrabold text-white/20 uppercase">
-        {[...names, ...names].map((n, i) => (
-          <span key={i} className={i % 2 ? "" : "text-transparent [-webkit-text-stroke:1px_rgba(255,255,255,.35)]"}>{n}</span>
+        {[...ideas, ...ideas].map((idea, i) => (
+          <span key={i} className={i % 2 ? "" : "text-transparent [-webkit-text-stroke:1px_rgba(255,255,255,.35)]"}>{idea}</span>
         ))}
       </div>
     </div>

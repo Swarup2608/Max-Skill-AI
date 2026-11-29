@@ -44,7 +44,7 @@ export default async function GuidePage({ params }: Props) {
               <b className="text-navy-2">{g.level}</b>
             </nav>
             <div className="rv mb-4 flex flex-wrap gap-2" style={{ ["--d" as string]: ".05s" }}>
-              <span className={`rounded-full px-3.5 py-1.5 text-xs font-semibold text-white ${g.level === "Beginner" ? "bg-coral" : "bg-peri"}`}>{g.level}</span>
+              <span className={`rounded-full px-3.5 py-1.5 text-xs font-semibold ${g.level === "Beginner" ? "bg-coral text-white" : g.level === "Intermediate" ? "bg-peri text-white" : "bg-sun text-navy"}`}>{g.level}</span>
               <span className="rounded-full border border-[#e7e4dc] bg-white px-3.5 py-1.5 text-xs font-semibold text-navy-2">{g.time}</span>
               <span className="rounded-full border border-[#e7e4dc] bg-white px-3.5 py-1.5 text-xs font-semibold text-navy-2">{secs.length} sections</span>
             </div>
@@ -59,7 +59,7 @@ export default async function GuidePage({ params }: Props) {
             <span className="absolute -top-6 -left-2.5 -z-10 size-37.5 animate-bob rounded-full bg-sun" />
             <span className="absolute -right-4 -bottom-5 -z-10 size-27.5 animate-bob-slow rounded-full bg-peri" />
             <div className="relative ml-auto aspect-[4/5] max-h-[520px] -rotate-2 overflow-hidden rounded-[30px] border-5 border-white shadow-[0_40px_80px_-35px_rgba(27,42,107,.55)] transition-transform duration-600 hover:scale-[1.02] hover:rotate-0">
-              <Image src={asset(`/images/${g.image}.webp`)} alt="" fill priority sizes="(max-width:900px) 80vw, 420px" className="object-cover" />
+              <Image src={asset(`/images/${g.image}.${g.image === "guide-chain" ? "png" : "webp"}`)} alt="" fill priority sizes="(max-width:900px) 80vw, 420px" className="object-cover" />
             </div>
           </div>
         </div>

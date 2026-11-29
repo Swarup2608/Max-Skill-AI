@@ -1,6 +1,6 @@
 import type { CSSProperties } from "react";
 
-/** The SkillDrop mark. */
+/** The Max Skill AI mark. */
 export function LogoMark({ className = "size-7.5", color = "#ff8a4c" }: { className?: string; color?: string }) {
   return (
     <svg viewBox="0 0 32 32" fill="none" className={className} aria-hidden="true">

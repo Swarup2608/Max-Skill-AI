@@ -1,8 +1,8 @@
 /** Edit this to point at your GitHub repo. */
 export const SITE = {
-  name: "SkillDrop",
+  name: "Max Skill AI",
   author: "Swarup",
-  repo: "Swarup2608/claude-skills",
+  repo: "Swarup2608/max-skill-ai",
   branch: "main",
   skillsPath: "skills",
   portfolio: "https://mnsswarup.dev",

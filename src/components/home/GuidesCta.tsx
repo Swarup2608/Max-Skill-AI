@@ -21,16 +21,17 @@ export function GuidesCta() {
           <SectionNum n={4} />
           <h2 className="display text-[clamp(34px,5vw,56px)]">Guides</h2>
         </div>
-        <div className="grid grid-cols-2 gap-6 max-[760px]:grid-cols-1">
+        <div className="grid grid-cols-3 items-start gap-6 max-[760px]:grid-cols-1">
           {GUIDES.map((g, i) => (
             <Link key={g.id} href={`/guides/${g.id}/`}
-              className={`rv group relative block aspect-[4/5] max-h-[560px] overflow-hidden rounded-[22px] border-[3px] border-white ${i === 1 ? "-mt-15 max-[760px]:mt-0" : ""}`}
+              className={`rv group relative block aspect-[4/5] max-h-[560px] overflow-hidden rounded-[22px] border-[3px] border-white ${i === 1 ? "mt-[60px] max-[760px]:mt-0" : ""}`}
               style={{ ["--d" as string]: `${i * 0.15}s` }}>
-              <Image src={asset(`/images/${g.image}.webp`)} alt="" fill sizes="(max-width:760px) 92vw, 560px" className="object-cover transition-transform duration-1000 ease-out-soft group-hover:scale-[1.06]" />
+              <Image src={asset(`/images/${g.image}.${g.image === "guide-chain" ? "png" : "webp"}`)} alt="" fill sizes="(max-width:760px) 92vw, 560px" className="object-cover transition-transform duration-1000 ease-out-soft group-hover:scale-[1.06]" />
               <div className="pointer-events-none absolute inset-0 bg-gradient-to-b from-transparent from-35% to-navy/90" />
-              <span className="absolute top-4.5 right-5 font-display text-[13px] font-bold text-sun">SkillDrop</span>
+              <span className="absolute top-4.5 right-5 font-display text-[13px] font-bold text-sun">Max Skill AI</span>
               <div className="absolute inset-x-5.5 bottom-4.5">
                 <h3 className="mb-3.5 font-display text-[clamp(22px,2.6vw,30px)] leading-[1.05] font-extrabold">{g.title}</h3>
+                <p className="mb-3 text-[12px] leading-[1.5] text-[#d7dbf7]">{g.summary}</p>
                 <div className="flex justify-between border-t border-white/35 pt-3 text-[11px] text-[#d7dbf7]">
                   <span>{g.time}</span>
                   <span>{g.level}</span>

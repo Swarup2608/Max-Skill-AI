@@ -6,7 +6,7 @@ import { ToastProvider } from "@/components/Toast";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: { default: "SkillDrop — Open-source Claude skills by Swarup", template: "%s | SkillDrop" },
+  title: { default: "Max Skill AI — Open-source Claude skills by Swarup", template: "%s | Max Skill AI" },
   description: "A free library of Claude skills. Copy a SKILL.md in one click or download it.",
 };
 

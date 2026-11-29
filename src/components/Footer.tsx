@@ -15,7 +15,7 @@ export function Footer() {
       <div className={`${container} flex flex-wrap items-center justify-between gap-5`}>
         <Link href="/" className="flex items-center gap-2.5 font-display leading-[0.9] font-extrabold text-white">
           <LogoMark />
-          <span>Skill<br />Drop.</span>
+          <span>Max<br />Skill AI.</span>
         </Link>
         <nav className="flex gap-7 text-[13px]">
           <Link href="/" className="hover:text-coral">Home</Link>

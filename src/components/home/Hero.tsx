@@ -42,7 +42,7 @@ export function Hero() {
     };
   }, []);
 
-  const words = ["Skill", "Drop!"];
+  const words = ["Max", "Skill AI"];
   return (
     <section className="relative min-h-screen overflow-hidden bg-cream pt-32.5 max-[900px]:pt-27.5" id="top">
       <Clouds />
@@ -85,7 +85,7 @@ export function Hero() {
             <div ref={artRef} className="animate-bob">
               <Image
                 src={asset("/images/hero.webp")}
-                alt="The SkillDrop crew flying in a rocket van full of skills"
+                alt="The Max Skill AI crew flying in a rocket van full of skills"
                 width={1400}
                 height={933}
                 priority

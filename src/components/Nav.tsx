@@ -35,9 +35,9 @@ export function Nav() {
       }`}
     >
       <div className={`${container} flex items-center justify-between`}>
-        <Link href="/" className="flex items-center gap-2.5 font-display text-base leading-[0.9] font-extrabold text-navy" aria-label="SkillDrop home">
+        <Link href="/" className="flex items-center gap-2.5 font-display text-base leading-[0.9] font-extrabold text-navy" aria-label="Max Skill AI home">
           <LogoMark />
-          <span>Skill<br />Drop.</span>
+          <span>Max<br />Skill AI.</span>
         </Link>
 
         <ul
