@@ -4,7 +4,7 @@
 .p{font-family:Poppins,Arial,sans-serif}
 .in{animation:in .9s cubic-bezier(.2,.8,.2,1) both}@keyframes in{from{opacity:0;transform:translateX(-40px)}to{opacity:1;transform:none}}
 .ring{transform-box:fill-box;transform-origin:center;animation:pop .7s cubic-bezier(.2,.8,.2,1) both}@keyframes pop{from{transform:scale(.3);opacity:0}to{transform:none;opacity:1}}
-.ln{stroke-dasharray:743;stroke-dashoffset:743;animation:draw 1.4s cubic-bezier(.2,.8,.2,1) .3s forwards}@keyframes draw{to{stroke-dashoffset:0}}
+.ln{stroke-dasharray:690;stroke-dashoffset:690;animation:draw 1.4s cubic-bezier(.2,.8,.2,1) .3s forwards}@keyframes draw{to{stroke-dashoffset:0}}
 .g{transform-box:fill-box;transform-origin:center;animation:spin 30s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}.ln{stroke-dashoffset:0}}
 </style>
@@ -12,7 +12,7 @@
 <g opacity=".06" transform="translate(1110,-30) scale(6)"><g class="g"><path d="M6 6h20M16 6v20M9 13h14M7 26l9-8 9 8" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g></g>
 <g class="ring"><circle cx="66" cy="60" r="27" fill="none" stroke="#ff8a4c" stroke-width="3"/>
 <text class="t" x="66" y="69" font-size="24" fill="#fff" text-anchor="middle">01</text></g>
-<g class="in" style="animation-delay:.1s"><text class="t" x="114" y="64" font-size="44" fill="#fff">WHY SKILLDROP</text>
+<g class="in" style="animation-delay:.1s"><text class="t" x="114" y="64" font-size="44" fill="#fff">WHY MAX SKILL AI</text>
 <text class="p" x="116" y="94" font-size="16" fill="#b8bfe6">Skills are folders of instructions that teach Claude one job really well.</text></g>
-<path class="ln" d="M487 50H1230" stroke="#ff8a4c" stroke-width="3" stroke-linecap="round" opacity=".7"/>
+<path class="ln" d="M540 50H1230" stroke="#ff8a4c" stroke-width="3" stroke-linecap="round" opacity=".7"/>
 </svg>

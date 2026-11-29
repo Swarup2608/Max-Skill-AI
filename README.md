@@ -1,16 +1,16 @@
 <!--
-  Animated README for SkillDrop.
+  Animated README for Max Skill AI.
   All animated parts are SVGs in .github/readme/ (CSS animations play on GitHub).
-  Change SITE_URL below if your Pages URL is different: https://swarup2608.github.io/claude-skills
+  Change SITE_URL below if your Pages URL is different: https://swarup2608.github.io/Max-Skill-AI
 -->
 
 <p align="center">
-  <a href="https://swarup2608.github.io/claude-skills/"><img src=".github/readme/header.svg" alt="SkillDrop — open-source Claude skills" width="100%"></a>
+  <a href="https://swarup2608.github.io/Max-Skill-AI/"><img src=".github/readme/header.svg" alt="Max Skill AI — open-source Claude skills" width="100%"></a>
 </p>
 
 <p align="center">
-  <a href="https://swarup2608.github.io/claude-skills/"><img alt="Live site" src="https://img.shields.io/badge/live%20site-skilldrop-ff8a4c?style=for-the-badge&labelColor=16225c"></a>
-  <a href="https://github.com/Swarup2608/claude-skills/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/Swarup2608/claude-skills?style=for-the-badge&color=5b6cf0&labelColor=16225c"></a>
+  <a href="https://swarup2608.github.io/Max-Skill-AI/"><img alt="Live site" src="https://img.shields.io/badge/live%20site-max%20skill%20ai-ff8a4c?style=for-the-badge&labelColor=16225c"></a>
+  <a href="https://github.com/Swarup2608/Max-Skill-AI/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/Swarup2608/Max-Skill-AI?style=for-the-badge&color=5b6cf0&labelColor=16225c"></a>
   <img alt="Skills" src="https://img.shields.io/badge/skills-6-ffd23f?style=for-the-badge&labelColor=16225c">
   <img alt="MIT" src="https://img.shields.io/badge/license-MIT-7c8cff?style=for-the-badge&labelColor=16225c">
 </p>
@@ -23,64 +23,64 @@
 <p align="center"><img src=".github/readme/ticker.svg" alt="Skills: animated-business-website, local-business-discovery, social-media-manager, marketing-context, kids-animated-video, hackathon-fde" width="100%"></p>
 
 <p align="center">
-  <a href="https://swarup2608.github.io/claude-skills/"><img src=".github/readme/demo.gif" alt="SkillDrop demo: home, filters, a skill page and a guide" width="100%"></a>
+  <a href="https://swarup2608.github.io/Max-Skill-AI/"><img src=".github/readme/demo.gif" alt="Max Skill AI demo: home, filters, a skill page and a guide" width="100%"></a>
   <br><sub>▶ Home → all skills with filters → a skill page → a guide</sub>
 </p>
 
 <img src=".github/readme/divider.svg" alt="" width="100%">
 
-<img src=".github/readme/section-01.svg" alt="01 — Why SkillDrop" width="100%">
+<img src=".github/readme/section-01.svg" alt="01 — Why Max Skill AI" width="100%">
 
 <p align="center"><img src=".github/readme/features.svg" alt="Copy in one click · Download ready · Open source" width="100%"></p>
 
-A **skill** is just a folder with a `SKILL.md` inside: a short description that tells Claude *when* to use it, and instructions that tell it *how*. SkillDrop is a home for mine, each one tested on real projects, with a live site where you can browse, preview, copy or download every file.
+A **skill** is just a folder with a `SKILL.md` inside: a short description that tells Claude *when* to use it, and instructions that tell it *how*. Max Skill AI is a home for mine, each one tested on real projects, with a live site where you can browse, preview, copy or download every file.
 
 <img src=".github/readme/section-02.svg" alt="02 — The skills" width="100%">
 
 <table>
 <tr>
 <td width="33%" valign="top">
-<a href="https://swarup2608.github.io/claude-skills/skills/animated-business-website/"><img src="public/images/skill-animated-business-website.webp" alt="animated-business-website" width="100%"></a>
-<p><b><a href="https://swarup2608.github.io/claude-skills/skills/animated-business-website/">animated-business-website</a></b><br><sub>🏷️ Web design · v1.2</sub></p>
+<a href="https://swarup2608.github.io/Max-Skill-AI/skills/animated-business-website/"><img src="public/images/skill-animated-business-website.webp" alt="animated-business-website" width="100%"></a>
+<p><b><a href="https://swarup2608.github.io/Max-Skill-AI/skills/animated-business-website/">animated-business-website</a></b><br><sub>🏷️ Web design · v1.2</sub></p>
 <p>Turns pasted business data into a single-file, cinematic animated website with GSAP, ScrollTrigger and Lenis.</p>
-<p><a href="https://swarup2608.github.io/claude-skills/skills/animated-business-website/"><b>Know more →</b></a> · <a href="skills/animated-business-website/SKILL.md">SKILL.md</a></p>
+<p><a href="https://swarup2608.github.io/Max-Skill-AI/skills/animated-business-website/"><b>Know more →</b></a> · <a href="skills/animated-business-website/SKILL.md">SKILL.md</a></p>
 </td>
 <td width="33%" valign="top">
-<a href="https://swarup2608.github.io/claude-skills/skills/local-business-discovery/"><img src="public/images/skill-local-business-discovery.webp" alt="local-business-discovery" width="100%"></a>
-<p><b><a href="https://swarup2608.github.io/claude-skills/skills/local-business-discovery/">local-business-discovery</a></b><br><sub>🏷️ Lead gen · v1.0</sub></p>
+<a href="https://swarup2608.github.io/Max-Skill-AI/skills/local-business-discovery/"><img src="public/images/skill-local-business-discovery.webp" alt="local-business-discovery" width="100%"></a>
+<p><b><a href="https://swarup2608.github.io/Max-Skill-AI/skills/local-business-discovery/">local-business-discovery</a></b><br><sub>🏷️ Lead gen · v1.0</sub></p>
 <p>Finds local businesses in any area, flags who has no website, and builds a dashboard plus CSV/JSON exports.</p>
-<p><a href="https://swarup2608.github.io/claude-skills/skills/local-business-discovery/"><b>Know more →</b></a> · <a href="skills/local-business-discovery/SKILL.md">SKILL.md</a></p>
+<p><a href="https://swarup2608.github.io/Max-Skill-AI/skills/local-business-discovery/"><b>Know more →</b></a> · <a href="skills/local-business-discovery/SKILL.md">SKILL.md</a></p>
 </td>
 <td width="33%" valign="top">
-<a href="https://swarup2608.github.io/claude-skills/skills/social-media-manager/"><img src="public/images/skill-social-media-manager.webp" alt="social-media-manager" width="100%"></a>
-<p><b><a href="https://swarup2608.github.io/claude-skills/skills/social-media-manager/">social-media-manager</a></b><br><sub>🏷️ Marketing · v1.0</sub></p>
+<a href="https://swarup2608.github.io/Max-Skill-AI/skills/social-media-manager/"><img src="public/images/skill-social-media-manager.webp" alt="social-media-manager" width="100%"></a>
+<p><b><a href="https://swarup2608.github.io/Max-Skill-AI/skills/social-media-manager/">social-media-manager</a></b><br><sub>🏷️ Marketing · v1.0</sub></p>
 <p>Social strategy, content calendars, community engagement and growth plans across platforms.</p>
-<p><a href="https://swarup2608.github.io/claude-skills/skills/social-media-manager/"><b>Know more →</b></a> · <a href="skills/social-media-manager/SKILL.md">SKILL.md</a></p>
+<p><a href="https://swarup2608.github.io/Max-Skill-AI/skills/social-media-manager/"><b>Know more →</b></a> · <a href="skills/social-media-manager/SKILL.md">SKILL.md</a></p>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://swarup2608.github.io/claude-skills/skills/marketing-context/"><img src="public/images/skill-marketing-context.webp" alt="marketing-context" width="100%"></a>
-<p><b><a href="https://swarup2608.github.io/claude-skills/skills/marketing-context/">marketing-context</a></b><br><sub>🏷️ Marketing · v1.0</sub></p>
+<a href="https://swarup2608.github.io/Max-Skill-AI/skills/marketing-context/"><img src="public/images/skill-marketing-context.webp" alt="marketing-context" width="100%"></a>
+<p><b><a href="https://swarup2608.github.io/Max-Skill-AI/skills/marketing-context/">marketing-context</a></b><br><sub>🏷️ Marketing · v1.0</sub></p>
 <p>Builds the brand voice, personas and positioning file that every other marketing skill reads.</p>
-<p><a href="https://swarup2608.github.io/claude-skills/skills/marketing-context/"><b>Know more →</b></a> · <a href="skills/marketing-context/SKILL.md">SKILL.md</a></p>
+<p><a href="https://swarup2608.github.io/Max-Skill-AI/skills/marketing-context/"><b>Know more →</b></a> · <a href="skills/marketing-context/SKILL.md">SKILL.md</a></p>
 </td>
 <td width="33%" valign="top">
-<a href="https://swarup2608.github.io/claude-skills/skills/kids-animated-video/"><img src="public/images/skill-kids-animated-video.webp" alt="kids-animated-video" width="100%"></a>
-<p><b><a href="https://swarup2608.github.io/claude-skills/skills/kids-animated-video/">kids-animated-video</a></b><br><sub>🏷️ Video · v1.0</sub></p>
+<a href="https://swarup2608.github.io/Max-Skill-AI/skills/kids-animated-video/"><img src="public/images/skill-kids-animated-video.webp" alt="kids-animated-video" width="100%"></a>
+<p><b><a href="https://swarup2608.github.io/Max-Skill-AI/skills/kids-animated-video/">kids-animated-video</a></b><br><sub>🏷️ Video · v1.0</sub></p>
 <p>Creates children's animated story videos with consistent characters, narration and captions.</p>
-<p><a href="https://swarup2608.github.io/claude-skills/skills/kids-animated-video/"><b>Know more →</b></a> · <a href="skills/kids-animated-video/SKILL.md">SKILL.md</a></p>
+<p><a href="https://swarup2608.github.io/Max-Skill-AI/skills/kids-animated-video/"><b>Know more →</b></a> · <a href="skills/kids-animated-video/SKILL.md">SKILL.md</a></p>
 </td>
 <td width="33%" valign="top">
-<a href="https://swarup2608.github.io/claude-skills/skills/hackathon-fde/"><img src="public/images/skill-hackathon-fde.webp" alt="hackathon-fde" width="100%"></a>
-<p><b><a href="https://swarup2608.github.io/claude-skills/skills/hackathon-fde/">hackathon-fde</a></b><br><sub>🏷️ Strategy · v1.0</sub></p>
+<a href="https://swarup2608.github.io/Max-Skill-AI/skills/hackathon-fde/"><img src="public/images/skill-hackathon-fde.webp" alt="hackathon-fde" width="100%"></a>
+<p><b><a href="https://swarup2608.github.io/Max-Skill-AI/skills/hackathon-fde/">hackathon-fde</a></b><br><sub>🏷️ Strategy · v1.0</sub></p>
 <p>Acts as a Forward Deployed Engineer for hackathon discovery, stakeholder questions and solution design.</p>
-<p><a href="https://swarup2608.github.io/claude-skills/skills/hackathon-fde/"><b>Know more →</b></a> · <a href="skills/hackathon-fde/SKILL.md">SKILL.md</a></p>
+<p><a href="https://swarup2608.github.io/Max-Skill-AI/skills/hackathon-fde/"><b>Know more →</b></a> · <a href="skills/hackathon-fde/SKILL.md">SKILL.md</a></p>
 </td>
 </tr>
 </table>
 
-<p align="center"><a href="https://swarup2608.github.io/claude-skills/skills/"><b>🔎 Browse and filter all skills on the live site →</b></a></p>
+<p align="center"><a href="https://swarup2608.github.io/Max-Skill-AI/skills/"><b>🔎 Browse and filter all skills on the live site →</b></a></p>
 
 <img src=".github/readme/section-03.svg" alt="03 — Install in 60 seconds" width="100%">
 
@@ -88,11 +88,11 @@ A **skill** is just a folder with a `SKILL.md` inside: a short description that 
 
 ```bash
 mkdir -p ~/.claude/skills/animated-business-website && \
-curl -fsSL https://raw.githubusercontent.com/Swarup2608/claude-skills/main/skills/animated-business-website/SKILL.md \
+curl -fsSL https://raw.githubusercontent.com/Swarup2608/Max-Skill-AI/main/skills/animated-business-website/SKILL.md \
   -o ~/.claude/skills/animated-business-website/SKILL.md
 ```
 
-Swap the folder name for any skill: [`animated-business-website`](https://swarup2608.github.io/claude-skills/skills/animated-business-website/) · [`local-business-discovery`](https://swarup2608.github.io/claude-skills/skills/local-business-discovery/) · [`social-media-manager`](https://swarup2608.github.io/claude-skills/skills/social-media-manager/) · [`marketing-context`](https://swarup2608.github.io/claude-skills/skills/marketing-context/) · [`kids-animated-video`](https://swarup2608.github.io/claude-skills/skills/kids-animated-video/) · [`hackathon-fde`](https://swarup2608.github.io/claude-skills/skills/hackathon-fde/)
+Swap the folder name for any skill: [`animated-business-website`](https://swarup2608.github.io/Max-Skill-AI/skills/animated-business-website/) · [`local-business-discovery`](https://swarup2608.github.io/Max-Skill-AI/skills/local-business-discovery/) · [`social-media-manager`](https://swarup2608.github.io/Max-Skill-AI/skills/social-media-manager/) · [`marketing-context`](https://swarup2608.github.io/Max-Skill-AI/skills/marketing-context/) · [`kids-animated-video`](https://swarup2608.github.io/Max-Skill-AI/skills/kids-animated-video/) · [`hackathon-fde`](https://swarup2608.github.io/Max-Skill-AI/skills/hackathon-fde/)
 
 <details>
 <summary><b>Other ways to install</b></summary>
@@ -100,7 +100,7 @@ Swap the folder name for any skill: [`animated-business-website`](https://swarup
 | Where | How |
 |---|---|
 | **Project only** | Put it in `.claude/skills/<name>/SKILL.md` inside your repo and commit it |
-| **Every skill at once** | [Download the repo as a .zip](https://github.com/Swarup2608/claude-skills/archive/refs/heads/main.zip) and copy the folders you want from `skills/` |
+| **Every skill at once** | [Download the repo as a .zip](https://github.com/Swarup2608/Max-Skill-AI/archive/refs/heads/main.zip) and copy the folders you want from `skills/` |
 | **Claude apps** | Zip the skill *folder* and upload it from the Skills area in Claude's settings |
 | **From the website** | Every skill page has **Copy**, **Download** and a ready-made install command |
 
@@ -112,13 +112,13 @@ Start a new session afterwards. You don't need to name the skill — Claude pick
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://swarup2608.github.io/claude-skills/guides/install/"><img src="public/images/guide-install.webp" alt="Install a skill in 60 seconds" width="100%"></a>
-<p><b><a href="https://swarup2608.github.io/claude-skills/guides/install/">Install a skill in 60 seconds</a></b><br><sub>🟠 Beginner · 3 min read</sub></p>
-<p>Grab any skill from SkillDrop and get Claude using it, in Claude Code or in the Claude apps.</p>
+<a href="https://swarup2608.github.io/Max-Skill-AI/guides/install/"><img src="public/images/guide-install.webp" alt="Install a skill in 60 seconds" width="100%"></a>
+<p><b><a href="https://swarup2608.github.io/Max-Skill-AI/guides/install/">Install a skill in 60 seconds</a></b><br><sub>🟠 Beginner · 3 min read</sub></p>
+<p>Grab any skill from Max Skill AI and get Claude using it, in Claude Code or in the Claude apps.</p>
 </td>
 <td width="50%" valign="top">
-<a href="https://swarup2608.github.io/claude-skills/guides/write/"><img src="public/images/guide-write.webp" alt="Write your own skill" width="100%"></a>
-<p><b><a href="https://swarup2608.github.io/claude-skills/guides/write/">Write your own skill</a></b><br><sub>🟣 Intermediate · 6 min read</sub></p>
+<a href="https://swarup2608.github.io/Max-Skill-AI/guides/write/"><img src="public/images/guide-write.webp" alt="Write your own skill" width="100%"></a>
+<p><b><a href="https://swarup2608.github.io/Max-Skill-AI/guides/write/">Write your own skill</a></b><br><sub>🟣 Intermediate · 6 min read</sub></p>
 <p>The anatomy of a great SKILL.md: frontmatter that triggers at the right time and instructions Claude can follow.</p>
 </td>
 </tr>
@@ -178,7 +178,7 @@ npm run build     # static site → ./out
 <img src=".github/readme/divider.svg" alt="" width="100%">
 
 <p align="center">
-  <a href="https://github.com/Swarup2608/claude-skills"><img src=".github/readme/cta.svg" alt="Get started and stay updated on new skills — Star on GitHub" width="100%"></a>
+  <a href="https://github.com/Swarup2608/Max-Skill-AI"><img src=".github/readme/cta.svg" alt="Get started and stay updated on new skills — Star on GitHub" width="100%"></a>
 </p>
 
 <p align="center">
