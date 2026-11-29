@@ -66,9 +66,13 @@ function Marquee() {
   ];
   return (
     <div className="relative z-[2] mt-5 overflow-hidden border-y border-white/10 py-6">
-      <div className="flex w-max animate-marquee gap-12.5 font-display text-[28px] font-extrabold text-white/20 uppercase">
+      {/* padding (not gap) keeps the two copies exactly 50% apart, so the loop is seamless */}
+      <div className="flex w-max animate-marquee font-body text-[26px] font-medium tracking-[0.04em] uppercase">
         {[...ideas, ...ideas].map((idea, i) => (
-          <span key={i} className={i % 2 ? "" : "text-transparent [-webkit-text-stroke:1px_rgba(255,255,255,.35)]"}>{idea}</span>
+          <span key={i} aria-hidden={i >= ideas.length} className="flex items-center">
+            <span className={i % 2 ? "text-[#b8bfe6]" : "text-white"}>{idea}</span>
+            <span className="mx-8.5 size-2.5 rounded-full bg-coral" />
+          </span>
         ))}
       </div>
     </div>
