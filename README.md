@@ -1,15 +1,15 @@
 <!--
   Animated README for Max Skill AI.
   All animated parts are SVGs in .github/readme/ (CSS animations play on GitHub).
-  Change SITE_URL below if your Pages URL is different: https://swarup2608.github.io/Max-Skill-AI
+  Live site: https://max-skill-ai.vercel.app
 -->
 
 <p align="center">
-  <a href="https://swarup2608.github.io/Max-Skill-AI/"><img src=".github/readme/header.svg" alt="Max Skill AI — open-source Claude skills" width="100%"></a>
+  <a href="https://max-skill-ai.vercel.app/"><img src=".github/readme/header.svg" alt="Max Skill AI — open-source Claude skills" width="100%"></a>
 </p>
 
 <p align="center">
-  <a href="https://swarup2608.github.io/Max-Skill-AI/"><img alt="Live site" src="https://img.shields.io/badge/live%20site-max%20skill%20ai-ff8a4c?style=for-the-badge&labelColor=16225c"></a>
+  <a href="https://max-skill-ai.vercel.app/"><img alt="Live site" src="https://img.shields.io/badge/live%20site-max%20skill%20ai-ff8a4c?style=for-the-badge&labelColor=16225c"></a>
   <a href="https://github.com/Swarup2608/Max-Skill-AI/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/Swarup2608/Max-Skill-AI?style=for-the-badge&color=5b6cf0&labelColor=16225c"></a>
   <img alt="Skills" src="https://img.shields.io/badge/skills-6-ffd23f?style=for-the-badge&labelColor=16225c">
   <img alt="MIT" src="https://img.shields.io/badge/license-MIT-7c8cff?style=for-the-badge&labelColor=16225c">
@@ -23,7 +23,7 @@
 <p align="center"><img src=".github/readme/ticker.svg" alt="Skills: animated-business-website, local-business-discovery, social-media-manager, marketing-context, kids-animated-video, hackathon-fde" width="100%"></p>
 
 <p align="center">
-  <a href="https://swarup2608.github.io/Max-Skill-AI/"><img src=".github/readme/demo.gif" alt="Max Skill AI demo: home, filters, a skill page and a guide" width="100%"></a>
+  <a href="https://max-skill-ai.vercel.app/"><img src=".github/readme/demo.gif" alt="Max Skill AI demo: home, filters, a skill page and a guide" width="100%"></a>
   <br><sub>▶ Home → all skills with filters → a skill page → a guide</sub>
 </p>
 
@@ -40,47 +40,47 @@ A **skill** is just a folder with a `SKILL.md` inside: a short description that 
 <table>
 <tr>
 <td width="33%" valign="top">
-<a href="https://swarup2608.github.io/Max-Skill-AI/skills/animated-business-website/"><img src="public/images/skill-animated-business-website.webp" alt="animated-business-website" width="100%"></a>
-<p><b><a href="https://swarup2608.github.io/Max-Skill-AI/skills/animated-business-website/">animated-business-website</a></b><br><sub>🏷️ Web design · v1.2</sub></p>
+<a href="https://max-skill-ai.vercel.app/skills/animated-business-website/"><img src="public/images/skill-animated-business-website.webp" alt="animated-business-website" width="100%"></a>
+<p><b><a href="https://max-skill-ai.vercel.app/skills/animated-business-website/">animated-business-website</a></b><br><sub>🏷️ Web design · v1.2</sub></p>
 <p>Turns pasted business data into a single-file, cinematic animated website with GSAP, ScrollTrigger and Lenis.</p>
-<p><a href="https://swarup2608.github.io/Max-Skill-AI/skills/animated-business-website/"><b>Know more →</b></a> · <a href="skills/animated-business-website/SKILL.md">SKILL.md</a></p>
+<p><a href="https://max-skill-ai.vercel.app/skills/animated-business-website/"><b>Know more →</b></a> · <a href="skills/animated-business-website/SKILL.md">SKILL.md</a></p>
 </td>
 <td width="33%" valign="top">
-<a href="https://swarup2608.github.io/Max-Skill-AI/skills/local-business-discovery/"><img src="public/images/skill-local-business-discovery.webp" alt="local-business-discovery" width="100%"></a>
-<p><b><a href="https://swarup2608.github.io/Max-Skill-AI/skills/local-business-discovery/">local-business-discovery</a></b><br><sub>🏷️ Lead gen · v1.0</sub></p>
+<a href="https://max-skill-ai.vercel.app/skills/local-business-discovery/"><img src="public/images/skill-local-business-discovery.webp" alt="local-business-discovery" width="100%"></a>
+<p><b><a href="https://max-skill-ai.vercel.app/skills/local-business-discovery/">local-business-discovery</a></b><br><sub>🏷️ Lead gen · v1.0</sub></p>
 <p>Finds local businesses in any area, flags who has no website, and builds a dashboard plus CSV/JSON exports.</p>
-<p><a href="https://swarup2608.github.io/Max-Skill-AI/skills/local-business-discovery/"><b>Know more →</b></a> · <a href="skills/local-business-discovery/SKILL.md">SKILL.md</a></p>
+<p><a href="https://max-skill-ai.vercel.app/skills/local-business-discovery/"><b>Know more →</b></a> · <a href="skills/local-business-discovery/SKILL.md">SKILL.md</a></p>
 </td>
 <td width="33%" valign="top">
-<a href="https://swarup2608.github.io/Max-Skill-AI/skills/social-media-manager/"><img src="public/images/skill-social-media-manager.webp" alt="social-media-manager" width="100%"></a>
-<p><b><a href="https://swarup2608.github.io/Max-Skill-AI/skills/social-media-manager/">social-media-manager</a></b><br><sub>🏷️ Marketing · v1.0</sub></p>
+<a href="https://max-skill-ai.vercel.app/skills/social-media-manager/"><img src="public/images/skill-social-media-manager.webp" alt="social-media-manager" width="100%"></a>
+<p><b><a href="https://max-skill-ai.vercel.app/skills/social-media-manager/">social-media-manager</a></b><br><sub>🏷️ Marketing · v1.0</sub></p>
 <p>Social strategy, content calendars, community engagement and growth plans across platforms.</p>
-<p><a href="https://swarup2608.github.io/Max-Skill-AI/skills/social-media-manager/"><b>Know more →</b></a> · <a href="skills/social-media-manager/SKILL.md">SKILL.md</a></p>
+<p><a href="https://max-skill-ai.vercel.app/skills/social-media-manager/"><b>Know more →</b></a> · <a href="skills/social-media-manager/SKILL.md">SKILL.md</a></p>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://swarup2608.github.io/Max-Skill-AI/skills/marketing-context/"><img src="public/images/skill-marketing-context.webp" alt="marketing-context" width="100%"></a>
-<p><b><a href="https://swarup2608.github.io/Max-Skill-AI/skills/marketing-context/">marketing-context</a></b><br><sub>🏷️ Marketing · v1.0</sub></p>
+<a href="https://max-skill-ai.vercel.app/skills/marketing-context/"><img src="public/images/skill-marketing-context.webp" alt="marketing-context" width="100%"></a>
+<p><b><a href="https://max-skill-ai.vercel.app/skills/marketing-context/">marketing-context</a></b><br><sub>🏷️ Marketing · v1.0</sub></p>
 <p>Builds the brand voice, personas and positioning file that every other marketing skill reads.</p>
-<p><a href="https://swarup2608.github.io/Max-Skill-AI/skills/marketing-context/"><b>Know more →</b></a> · <a href="skills/marketing-context/SKILL.md">SKILL.md</a></p>
+<p><a href="https://max-skill-ai.vercel.app/skills/marketing-context/"><b>Know more →</b></a> · <a href="skills/marketing-context/SKILL.md">SKILL.md</a></p>
 </td>
 <td width="33%" valign="top">
-<a href="https://swarup2608.github.io/Max-Skill-AI/skills/kids-animated-video/"><img src="public/images/skill-kids-animated-video.webp" alt="kids-animated-video" width="100%"></a>
-<p><b><a href="https://swarup2608.github.io/Max-Skill-AI/skills/kids-animated-video/">kids-animated-video</a></b><br><sub>🏷️ Video · v1.0</sub></p>
+<a href="https://max-skill-ai.vercel.app/skills/kids-animated-video/"><img src="public/images/skill-kids-animated-video.webp" alt="kids-animated-video" width="100%"></a>
+<p><b><a href="https://max-skill-ai.vercel.app/skills/kids-animated-video/">kids-animated-video</a></b><br><sub>🏷️ Video · v1.0</sub></p>
 <p>Creates children's animated story videos with consistent characters, narration and captions.</p>
-<p><a href="https://swarup2608.github.io/Max-Skill-AI/skills/kids-animated-video/"><b>Know more →</b></a> · <a href="skills/kids-animated-video/SKILL.md">SKILL.md</a></p>
+<p><a href="https://max-skill-ai.vercel.app/skills/kids-animated-video/"><b>Know more →</b></a> · <a href="skills/kids-animated-video/SKILL.md">SKILL.md</a></p>
 </td>
 <td width="33%" valign="top">
-<a href="https://swarup2608.github.io/Max-Skill-AI/skills/hackathon-fde/"><img src="public/images/skill-hackathon-fde.webp" alt="hackathon-fde" width="100%"></a>
-<p><b><a href="https://swarup2608.github.io/Max-Skill-AI/skills/hackathon-fde/">hackathon-fde</a></b><br><sub>🏷️ Strategy · v1.0</sub></p>
+<a href="https://max-skill-ai.vercel.app/skills/hackathon-fde/"><img src="public/images/skill-hackathon-fde.webp" alt="hackathon-fde" width="100%"></a>
+<p><b><a href="https://max-skill-ai.vercel.app/skills/hackathon-fde/">hackathon-fde</a></b><br><sub>🏷️ Strategy · v1.0</sub></p>
 <p>Acts as a Forward Deployed Engineer for hackathon discovery, stakeholder questions and solution design.</p>
-<p><a href="https://swarup2608.github.io/Max-Skill-AI/skills/hackathon-fde/"><b>Know more →</b></a> · <a href="skills/hackathon-fde/SKILL.md">SKILL.md</a></p>
+<p><a href="https://max-skill-ai.vercel.app/skills/hackathon-fde/"><b>Know more →</b></a> · <a href="skills/hackathon-fde/SKILL.md">SKILL.md</a></p>
 </td>
 </tr>
 </table>
 
-<p align="center"><a href="https://swarup2608.github.io/Max-Skill-AI/skills/"><b>🔎 Browse and filter all skills on the live site →</b></a></p>
+<p align="center"><a href="https://max-skill-ai.vercel.app/skills/"><b>🔎 Browse and filter all skills on the live site →</b></a></p>
 
 <img src=".github/readme/section-03.svg" alt="03 — Install in 60 seconds" width="100%">
 
@@ -92,7 +92,7 @@ curl -fsSL https://raw.githubusercontent.com/Swarup2608/Max-Skill-AI/main/skills
   -o ~/.claude/skills/animated-business-website/SKILL.md
 ```
 
-Swap the folder name for any skill: [`animated-business-website`](https://swarup2608.github.io/Max-Skill-AI/skills/animated-business-website/) · [`local-business-discovery`](https://swarup2608.github.io/Max-Skill-AI/skills/local-business-discovery/) · [`social-media-manager`](https://swarup2608.github.io/Max-Skill-AI/skills/social-media-manager/) · [`marketing-context`](https://swarup2608.github.io/Max-Skill-AI/skills/marketing-context/) · [`kids-animated-video`](https://swarup2608.github.io/Max-Skill-AI/skills/kids-animated-video/) · [`hackathon-fde`](https://swarup2608.github.io/Max-Skill-AI/skills/hackathon-fde/)
+Swap the folder name for any skill: [`animated-business-website`](https://max-skill-ai.vercel.app/skills/animated-business-website/) · [`local-business-discovery`](https://max-skill-ai.vercel.app/skills/local-business-discovery/) · [`social-media-manager`](https://max-skill-ai.vercel.app/skills/social-media-manager/) · [`marketing-context`](https://max-skill-ai.vercel.app/skills/marketing-context/) · [`kids-animated-video`](https://max-skill-ai.vercel.app/skills/kids-animated-video/) · [`hackathon-fde`](https://max-skill-ai.vercel.app/skills/hackathon-fde/)
 
 <details>
 <summary><b>Other ways to install</b></summary>
@@ -112,13 +112,13 @@ Start a new session afterwards. You don't need to name the skill — Claude pick
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://swarup2608.github.io/Max-Skill-AI/guides/install/"><img src="public/images/guide-install.webp" alt="Install a skill in 60 seconds" width="100%"></a>
-<p><b><a href="https://swarup2608.github.io/Max-Skill-AI/guides/install/">Install a skill in 60 seconds</a></b><br><sub>🟠 Beginner · 3 min read</sub></p>
+<a href="https://max-skill-ai.vercel.app/guides/install/"><img src="public/images/guide-install.webp" alt="Install a skill in 60 seconds" width="100%"></a>
+<p><b><a href="https://max-skill-ai.vercel.app/guides/install/">Install a skill in 60 seconds</a></b><br><sub>🟠 Beginner · 3 min read</sub></p>
 <p>Grab any skill from Max Skill AI and get Claude using it, in Claude Code or in the Claude apps.</p>
 </td>
 <td width="50%" valign="top">
-<a href="https://swarup2608.github.io/Max-Skill-AI/guides/write/"><img src="public/images/guide-write.webp" alt="Write your own skill" width="100%"></a>
-<p><b><a href="https://swarup2608.github.io/Max-Skill-AI/guides/write/">Write your own skill</a></b><br><sub>🟣 Intermediate · 6 min read</sub></p>
+<a href="https://max-skill-ai.vercel.app/guides/write/"><img src="public/images/guide-write.webp" alt="Write your own skill" width="100%"></a>
+<p><b><a href="https://max-skill-ai.vercel.app/guides/write/">Write your own skill</a></b><br><sub>🟣 Intermediate · 6 min read</sub></p>
 <p>The anatomy of a great SKILL.md: frontmatter that triggers at the right time and instructions Claude can follow.</p>
 </td>
 </tr>
@@ -132,7 +132,7 @@ Start a new session afterwards. You don't need to name the skill — Claude pick
   <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178c6?style=for-the-badge&logo=typescript&logoColor=white">
   <img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind_CSS_4-06b6d4?style=for-the-badge&logo=tailwindcss&logoColor=white">
   <img alt="react-icons" src="https://img.shields.io/badge/react--icons-e91e63?style=for-the-badge&logo=react&logoColor=white">
-  <img alt="GitHub Pages" src="https://img.shields.io/badge/GitHub_Pages-222?style=for-the-badge&logo=githubpages&logoColor=white">
+  <img alt="Vercel" src="https://img.shields.io/badge/Vercel-000?style=for-the-badge&logo=vercel&logoColor=white">
 </p>
 
 | Page | Route | Highlights |
@@ -171,7 +171,7 @@ npm run dev       # http://localhost:3000
 npm run build     # static site → ./out
 ```
 
-**Deploy:** push to `main`, then **Settings → Pages → Source: GitHub Actions**. The included workflow builds and publishes on every push and sets the base path for you.
+**Deploy:** the live site runs on [Vercel](https://max-skill-ai.vercel.app/). Import the repo in Vercel once (it detects Next.js automatically), and every push to `main` redeploys. Leave `NEXT_PUBLIC_BASE_PATH` unset — the site is served from the domain root.
 
 **Add a skill:** create `skills/<name>/SKILL.md`, add an entry to `src/lib/skills.ts`, drop `skill-<name>.webp` into `public/images/`, open a PR. 🎉
 
