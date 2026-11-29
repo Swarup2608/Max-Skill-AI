@@ -1,0 +1,81 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy: #16225c;
+  --color-navy-2: #1b2a6b;
+  --color-navy-3: #0f1438;
+  --color-ink: #121a47;
+  --color-peri: #5b6cf0;
+  --color-peri-2: #7c8cff;
+  --color-peri-soft: #e6e9ff;
+  --color-coral: #ff8a4c;
+  --color-coral-2: #ff6f2c;
+  --color-sun: #ffd23f;
+  --color-cream: #f4f1ea;
+  --color-muted: #7b82a8;
+  --color-mist: #b8bfe6;
+
+  --font-display: "Outfit", system-ui, sans-serif;
+  --font-body: "Poppins", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+
+  --ease-out-soft: cubic-bezier(0.2, 0.8, 0.2, 1);
+
+  --animate-bob: bob 5s ease-in-out infinite;
+  --animate-bob-slow: bob 7s ease-in-out infinite;
+  --animate-spin-slow: spin 14s linear infinite;
+  --animate-rise: rise 1s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+  --animate-dash: dash 1.6s linear infinite;
+  --animate-marquee: marquee 30s linear infinite;
+  --animate-pop: pop 0.6s cubic-bezier(0.2, 0.8, 0.2, 1) backwards;
+
+  @keyframes bob { 50% { transform: translateY(-16px) rotate(-1.2deg); } }
+  @keyframes rise { from { transform: translateY(105%); } to { transform: none; } }
+  @keyframes dash { to { stroke-dashoffset: -48; } }
+  @keyframes marquee { to { transform: translateX(-50%); } }
+  @keyframes pop { from { opacity: 0; transform: translateY(24px) scale(0.97); } to { opacity: 1; transform: none; } }
+  @keyframes drift { from { transform: translateX(-30vw); } to { transform: translateX(130vw); } }
+}
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  html, body { overflow-x: clip; }
+  body {
+    @apply bg-cream font-body text-ink antialiased;
+  }
+  button { cursor: pointer; }
+}
+
+/* Chunky uppercase display type */
+@utility display {
+  font-family: var(--font-display);
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: -0.02em;
+  line-height: 0.95;
+}
+
+/* Scroll reveal (toggled by <Reveal>) */
+.rv { opacity: 0; transform: translateY(40px); transition: opacity 1s var(--ease-out-soft), transform 1s var(--ease-out-soft); transition-delay: var(--d, 0s); }
+.rv.rv-l { transform: translateX(-50px); }
+.rv.rv-r { transform: translateX(60px); }
+.rv.rv-s { transform: scale(0.88); }
+.rv.in { opacity: 1; transform: none; }
+
+.cloud { position: absolute; z-index: 1; animation: drift linear infinite; }
+.road-dash { stroke-dasharray: 26 22; }
+
+/* Highlighted search matches */
+mark { background: rgb(255 210 63 / 0.55); color: inherit; border-radius: 3px; padding: 0 2px; }
+
+/* Collapsible FAQ */
+.qa-ans { display: grid; grid-template-rows: 0fr; transition: grid-template-rows 0.45s var(--ease-out-soft); }
+.qa-open .qa-ans { grid-template-rows: 1fr; }
+
+.no-scrollbar { scrollbar-width: none; }
+.no-scrollbar::-webkit-scrollbar { display: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+  .rv { opacity: 1; transform: none; }
+}
