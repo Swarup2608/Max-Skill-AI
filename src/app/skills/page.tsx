@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import { Suspense } from "react";
 import { SkillsBrowser } from "@/components/skills/SkillsBrowser";
 
 export const metadata: Metadata = {
@@ -8,9 +7,5 @@ export const metadata: Metadata = {
 };
 
 export default function SkillsPage() {
-  return (
-    <Suspense>
-      <SkillsBrowser />
-    </Suspense>
-  );
+  return <SkillsBrowser />;
 }

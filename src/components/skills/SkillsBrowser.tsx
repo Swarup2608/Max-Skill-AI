@@ -2,7 +2,6 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { useSearchParams } from "next/navigation";
 import { useEffect, useMemo, useState, type ReactNode } from "react";
 import { FiCheck, FiFilter, FiGrid, FiList, FiSearch, FiX } from "react-icons/fi";
 import { Clouds, Glyph, Road } from "@/components/Decor";
@@ -43,18 +42,33 @@ function Check({ label, count, checked, onChange }: { label: string; count: numb
 }
 
 export function SkillsBrowser() {
-  const params = useSearchParams();
-  const [q, setQ] = useState(params.get("q") ?? "");
-  const [heroQ, setHeroQ] = useState(params.get("q") ?? "");
-  const [cats, setCats] = useState<Set<string>>(new Set((params.get("cat") ?? "").split(",").filter(Boolean)));
-  const [tools, setTools] = useState<Set<string>>(new Set((params.get("tool") ?? "").split(",").filter(Boolean)));
-  const [sort, setSort] = useState<Sort>((params.get("sort") as Sort) || "featured");
+  const [q, setQ] = useState("");
+  const [heroQ, setHeroQ] = useState("");
+  const [cats, setCats] = useState<Set<string>>(new Set());
+  const [tools, setTools] = useState<Set<string>>(new Set());
+  const [sort, setSort] = useState<Sort>("featured");
   const [view, setView] = useState<"grid" | "list">("grid");
   const [drawer, setDrawer] = useState(false);
-  const [allTools, setAllTools] = useState(tools.size > 0);
+  const [allTools, setAllTools] = useState(false);
+  const [urlRead, setUrlRead] = useState(false);
+
+  /* read shared filters from the URL after mount, so the server HTML and first client render match */
+  useEffect(() => {
+    const p = new URLSearchParams(window.location.search);
+    const list = (k: string) => (p.get(k) ?? "").split(",").filter(Boolean);
+    const urlSort = p.get("sort") as Sort | null;
+    setQ(p.get("q") ?? "");
+    setHeroQ(p.get("q") ?? "");
+    setCats(new Set(list("cat")));
+    setTools(new Set(list("tool")));
+    if (urlSort && SORTS.some((s) => s.id === urlSort)) setSort(urlSort);
+    setAllTools(list("tool").length > 0);
+    setUrlRead(true);
+  }, []);
 
   /* keep the URL shareable */
   useEffect(() => {
+    if (!urlRead) return;
     const u = new URLSearchParams();
     if (q) u.set("q", q);
     if (cats.size) u.set("cat", [...cats].join(","));
@@ -62,7 +76,7 @@ export function SkillsBrowser() {
     if (sort !== "featured") u.set("sort", sort);
     const qs = u.toString();
     window.history.replaceState(null, "", window.location.pathname + (qs ? `?${qs}` : ""));
-  }, [q, cats, tools, sort]);
+  }, [urlRead, q, cats, tools, sort]);
 
   useEffect(() => {
     document.body.style.overflow = drawer ? "hidden" : "";

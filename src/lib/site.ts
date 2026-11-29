@@ -19,7 +19,7 @@ export const fileURL = (folder: string) =>
 export const installCmd = (folder: string) =>
   `mkdir -p ~/.claude/skills/${folder} && curl -fsSL ${rawURL(folder)} -o ~/.claude/skills/${folder}/SKILL.md`;
 
-/** Prefix public assets with the GitHub Pages base path. */
+/** Prefix public assets with the optional base path (empty on Vercel). */
 export const asset = (path: string) => `${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}${path}`;
 
 export const titleCase = (slug: string) =>

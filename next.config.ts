@@ -1,9 +1,9 @@
 import type { NextConfig } from "next";
 
 /**
- * Static export so the site can be hosted on GitHub Pages.
- * For a project page (username.github.io/repo) set NEXT_PUBLIC_BASE_PATH=/repo
- * when building. For a user page or custom domain, leave it empty.
+ * Static export (hosted on Vercel at the domain root).
+ * Only set NEXT_PUBLIC_BASE_PATH if the site is ever served from a subfolder,
+ * e.g. NEXT_PUBLIC_BASE_PATH=/subfolder. On Vercel, leave it empty.
  */
 const basePath = process.env.NEXT_PUBLIC_BASE_PATH || "";
 
